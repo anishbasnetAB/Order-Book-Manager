@@ -1,4 +1,0 @@
-/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/build/CMakeFiles/orderbook_lib.dir
-/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/build/CMakeFiles/myapp.dir
-/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/build/CMakeFiles/edit_cache.dir
-/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/build/CMakeFiles/rebuild_cache.dir
