@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wpedantic -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/tests.dir/tests/test_order.cpp.o CMakeFiles/tests.dir/tests/test_pricelevel.cpp.o CMakeFiles/tests.dir/tests/test_orderbook.cpp.o CMakeFiles/tests.dir/tests/test_matching_engine.cpp.o -o tests  liborderbook_lib.a lib/libgtest_main.a lib/libgtest.a

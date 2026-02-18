@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborderbook_lib.a CMakeFiles/orderbook_lib.dir/src/Order.cpp.o CMakeFiles/orderbook_lib.dir/src/PriceLevel.cpp.o CMakeFiles/orderbook_lib.dir/src/OrderBook.cpp.o CMakeFiles/orderbook_lib.dir/src/MatchingEngine.cpp.o CMakeFiles/orderbook_lib.dir/src/CSVParser.cpp.o
+/usr/bin/ranlib liborderbook_lib.a

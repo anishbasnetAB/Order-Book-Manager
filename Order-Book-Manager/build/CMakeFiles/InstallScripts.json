@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/cmake_install.cmake",
+		"/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

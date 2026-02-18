@@ -1,0 +1,5 @@
+if(EXISTS "/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/tests[1]_tests.cmake")
+  include("/Users/theanishbasnet/Documents/Projects/Order Book/order-book-engine/Order-Book-Manager/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()
