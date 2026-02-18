@@ -47,4 +47,7 @@ bool PriceLevel::empty() const {
     return orders_.empty();
 }
 
+Order& PriceLevel::back() {
+    return orders_.back();
+}
 } // namespace orderbook

@@ -1,26 +1,27 @@
-#include "orderbook/PriceLevel.hpp"
-#include <cassert>
+#include "orderbook/OrderBook.hpp"
 #include <iostream>
 
 int main() {
     using namespace orderbook;
 
-    PriceLevel level(15000);
+    OrderBook book;
 
-    level.addOrder(Order{1, "AAPL", Side::Buy, OrderType::Limit, 15000, 100, 100, now_ns()});
-    level.addOrder(Order{2, "AAPL", Side::Buy, OrderType::Limit, 15000, 50, 50, now_ns()});
+    book.addOrder(Order{1, "AAPL", Side::Sell, OrderType::Limit, 15200, 100, 100, now_ns()});
+    book.addOrder(Order{2, "AAPL", Side::Sell, OrderType::Limit, 15100, 50, 50, now_ns()});
+    book.addOrder(Order{3, "AAPL", Side::Buy, OrderType::Limit, 14900, 80, 80, now_ns()});
 
-    assert(level.totalQuantity() == 150);
-    assert(level.front().id == 1);
-    assert(level.orderCount() == 2);
+    std::cout << "Before matching:\n";
+    book.printBook();
 
-    level.removeOrder(1);
-    assert(level.front().id == 2);
-    assert(level.totalQuantity() == 50);
+    auto trades = book.addOrder(Order{4, "AAPL", Side::Buy, OrderType::Limit, 15150, 120, 120, now_ns()});
 
-    level.popFront();
-    assert(level.empty());
+    for (auto& t : trades) {
+        std::cout << "TRADE: " << t.quantity << " @ $"
+                  << t.price / 100 << "." << t.price % 100 << "\n";
+    }
 
-    std::cout << "Day 1 complete!" << std::endl;
+    std::cout << "\nAfter matching:\n";
+    book.printBook();
+
     return 0;
 }

@@ -9,7 +9,7 @@ namespace orderbook{ //namespace for custom variable names
     using Symbol = std::string;     // all the type
     using Quantity = std::uint32_t;  //its more convinent and easy to remember
 
-
+    using Timestamp = std::uint64_t;
     enum class Side {Buy,Sell};   //defining fixed set of choices
 
     enum class OrderType {Limit, Market};
